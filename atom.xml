@@ -3,13 +3,23 @@
  <title>GrinFit</title>
  <link href="https://fit.grin.io/atom.xml" rel="self"/>
  <link href="https://fit.grin.io/"/>
- <updated>2026-11-25T01:54:28-05:00</updated>
+ <updated>2026-12-20T19:17:04-05:00</updated>
  <id>https://fit.grin.io/</id>
  <author>
    <name>Grin</name>
    <email>alex@grin.io</email>
  </author>
 
+ 
+ <entry>
+   <title>Rock Climbing</title>
+   <link href="https://fit.grin.io/2026-12-20/rock-climbing"/>
+   <published>2026-12-20T19:16:59-05:00</published>
+   <updated>2026-12-20T19:16:59-05:00</updated>
+   <id>1088805025745096</id>
+   <content type="html">&lt;p&gt;an hour of rock climbing&lt;/p&gt;
+</content>
+ </entry>
  
  <entry>
    <title>Deck of Cards</title>
